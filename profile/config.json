@@ -1,0 +1,59 @@
+{
+  "username": "Jakpae",
+  "about": [
+    {
+      "msg": "학부연구생: 센서 위변조 탐지 모듈을 ESP32로 구현 중",
+      "date": "2026.12"
+    },
+    {
+      "msg": "가상 네트워크 구성 · 자동화 랩 시작",
+      "date": "2026.12"
+    },
+    {
+      "msg": "혈액 냉장고 센서 위변조 탐지 테스트베드 개발",
+      "date": "2026.12"
+    },
+    {
+      "msg": "혈액 냉장고 센서 위변조 탐지 시뮬레이션 제작",
+      "date": "2026.11"
+    }
+  ],
+  "stack": [
+    {
+      "title": "프로젝트에서 사용",
+      "items": [
+        ["Python", "python"],
+        ["Docker", "docker"],
+        ["Mosquitto", "eclipsemosquitto"],
+        ["InfluxDB", "influxdb"],
+        ["Grafana", "grafana"],
+        ["ESP32", "espressif"]
+      ]
+    },
+    {
+      "title": "공부하는 중",
+      "items": [
+        ["CCNA", "cisco"],
+        ["Linux", "linux"],
+        ["Containerlab", "containerlab"],
+        ["FRRouting", "frrouting"],
+        ["Ansible", "ansible"],
+        ["Arista EOS", "arista"]
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "netauto-lab",
+      "desc": ["가상 라우터와 스위치로 네트워크를 만들고,", "장비 설정과 점검을 Ansible로", "자동화하는 실습 프로젝트"],
+      "tags": ["Containerlab", "FRR", "Ansible"],
+      "status": "진행 중"
+    },
+    {
+      "repo": "blood-fridge-testbed",
+      "desc": ["혈액 냉장고의 온도 센서 값이 조작돼도", "냉장고의 소비 전력을 이용해", "조작을 알아내는 탐지 시스템"],
+      "tags": ["ESP32", "MQTT", "Python"],
+      "status": "진행 중"
+    }
+  ]
+}
