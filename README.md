@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="프로젝트에서 사용: Python, Docker, Mosquitto, InfluxDB, Grafana, ESP32 / 공부하는 중: CCNA, Linux, Containerlab, FRRouting, Ansible, GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="데이터 · 탐지: Python, scikit-learn, pandas, Mosquitto, InfluxDB, Grafana / 장비 · 실행 환경: ESP32, PlatformIO, Docker, Linux, GitHub Actions / 네트워크 · 자동화 (공부하는 중): CCNA, Containerlab, FRRouting, Ansible"></picture>
 </p>
 
 <p align="center">

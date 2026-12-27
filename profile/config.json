@@ -20,25 +20,33 @@
   ],
   "stack": [
     {
-      "title": "프로젝트에서 사용",
+      "title": "데이터 · 탐지",
       "items": [
         ["Python", "python"],
-        ["Docker", "docker"],
+        ["scikit-learn", "scikitlearn"],
+        ["pandas", "pandas"],
         ["Mosquitto", "eclipsemosquitto"],
         ["InfluxDB", "influxdb"],
-        ["Grafana", "grafana"],
-        ["ESP32", "espressif"]
+        ["Grafana", "grafana"]
       ]
     },
     {
-      "title": "공부하는 중",
+      "title": "장비 · 실행 환경",
+      "items": [
+        ["ESP32", "espressif"],
+        ["PlatformIO", "platformio"],
+        ["Docker", "docker"],
+        ["Linux", "linux"],
+        ["GitHub Actions", "githubactions"]
+      ]
+    },
+    {
+      "title": "네트워크 · 자동화 (공부하는 중)",
       "items": [
         ["CCNA", "cisco"],
-        ["Linux", "linux"],
         ["Containerlab", "containerlab"],
         ["FRRouting", "frrouting"],
-        ["Ansible", "ansible"],
-        ["GitHub Actions", "githubactions"]
+        ["Ansible", "ansible"]
       ]
     }
   ],
