@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="학부연구생: 센서 위변조 탐지 모듈을 ESP32로 구현 중 (2026.12) / 가상 네트워크 랩(VLAN · OSPF · BGP · QoS)과 와이파이 측정 도구 (2026.12) / 혈액 냉장고 센서 위변조 탐지 테스트베드 개발 (2026.12) / 혈액 냉장고 센서 위변조 탐지 시뮬레이션 제작 (2026.11)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="센서 위변조 탐지 모듈을 ESP32로 구현 중 (2026.12) / 가상 네트워크 랩(VLAN · OSPF · BGP · QoS)과 와이파이 측정 도구 (2026.12) / 혈액 냉장고 센서 위변조 탐지 테스트베드 개발 (2026.12) / 혈액 냉장고 센서 위변조 탐지 시뮬레이션 제작 (2026.11)"></picture>
 </p>
 
 <p align="center">
