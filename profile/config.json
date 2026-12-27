@@ -6,7 +6,7 @@
       "date": "2026.12"
     },
     {
-      "msg": "가상 네트워크 구성 · 자동화 랩 시작",
+      "msg": "가상 네트워크 랩(VLAN · OSPF · BGP · QoS)과 와이파이 측정 도구",
       "date": "2026.12"
     },
     {
@@ -38,15 +38,15 @@
         ["Containerlab", "containerlab"],
         ["FRRouting", "frrouting"],
         ["Ansible", "ansible"],
-        ["Arista EOS", "arista"]
+        ["GitHub Actions", "githubactions"]
       ]
     }
   ],
   "projects": [
     {
       "repo": "netauto-lab",
-      "desc": ["가상 라우터와 스위치로 네트워크를 만들고,", "장비 설정과 점검을 Ansible로", "자동화하는 실습 프로젝트"],
-      "tags": ["Containerlab", "FRR", "Ansible"],
+      "desc": ["도서관 와이파이가 느려지는 구간을 재고,", "가상 네트워크에서 원인을 재현해", "해결책을 시험하는 자동화 랩"],
+      "tags": ["Containerlab", "FRR", "Ansible", "Python"],
       "status": "진행 중"
     },
     {
